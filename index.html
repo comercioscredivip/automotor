@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Instructivos y videos del Registro Único de Automotores (RUNA).">
+    <title>Instructivo para registro del automotor — Trámites y videos</title>
+    <style>
+        :root {
+            --azul: #0b3d6e;
+            --azul-claro: #1466a8;
+            --fondo: #f2f5f8;
+            --texto: #22313f;
+            --muted: #64748b;
+            --borde: #dbe3ec;
+            --blanco: #fff;
+            --sombra: 0 8px 24px rgba(15, 42, 70, .08);
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--texto);
+            background: var(--fondo);
+        }
+
+        a { color: var(--azul-claro); }
+
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+        }
+        .skip-link:focus {
+            left: 1rem;
+            top: 1rem;
+            z-index: 10;
+            padding: .5rem 1rem;
+            background: var(--blanco);
+            border-radius: 6px;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--azul), var(--azul-claro));
+            color: var(--blanco);
+            padding: 3rem 1.25rem;
+        }
+
+        .contenedor {
+            width: min(100% - 2rem, 960px);
+            margin-inline: auto;
+        }
+
+        header h1 {
+            margin: 0 0 .5rem;
+            font-size: clamp(1.8rem, 4vw, 2.6rem);
+            letter-spacing: .02em;
+        }
+
+        header p {
+            margin: 0;
+            max-width: 60ch;
+            opacity: .9;
+        }
+
+        main { padding: 2.5rem 0 4rem; }
+
+        .indice {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .75rem;
+            margin-bottom: 2rem;
+        }
+
+        .indice a {
+            display: inline-block;
+            padding: .45rem .9rem;
+            background: var(--blanco);
+            border: 1px solid var(--borde);
+            border-radius: 999px;
+            font-size: .9rem;
+            text-decoration: none;
+            box-shadow: var(--sombra);
+        }
+
+        .indice a:hover,
+        .indice a:focus-visible {
+            border-color: var(--azul-claro);
+            color: var(--azul);
+        }
+
+        .paso {
+            background: var(--blanco);
+            border: 1px solid var(--borde);
+            border-radius: 12px;
+            box-shadow: var(--sombra);
+            padding: clamp(1.25rem, 3vw, 2rem);
+            margin-bottom: 2rem;
+            scroll-margin-top: 1rem;
+        }
+
+        .paso-cabecera {
+            display: flex;
+            align-items: center;
+            gap: .9rem;
+            margin-bottom: 1rem;
+        }
+
+        .numero {
+            flex: 0 0 auto;
+            display: grid;
+            place-items: center;
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 50%;
+            background: var(--azul);
+            color: var(--blanco);
+            font-weight: 700;
+        }
+
+        .paso h2 {
+            margin: 0;
+            font-size: clamp(1.15rem, 2.5vw, 1.45rem);
+            text-transform: uppercase;
+            line-height: 1.3;
+        }
+
+        .paso p { margin: 0 0 1rem; }
+
+        .boton {
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            padding: .6rem 1.1rem;
+            background: var(--azul-claro);
+            color: var(--blanco);
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: .95rem;
+        }
+
+        .boton:hover,
+        .boton:focus-visible { background: var(--azul); }
+
+        .video {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #0d1622;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .video video {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
+        .nota {
+            margin: 1rem 0 0;
+            padding-left: .8rem;
+            border-left: 3px solid var(--azul-claro);
+            color: var(--muted);
+            font-size: .9rem;
+        }
+
+        footer {
+            padding: 1.5rem 1rem;
+            text-align: center;
+            color: var(--muted);
+            font-size: .85rem;
+            border-top: 1px solid var(--borde);
+        }
+
+        @media (max-width: 520px) {
+            header { padding: 2rem 1.25rem; }
+            .paso-cabecera { align-items: flex-start; }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header>
+        <div class="contenedor">
+            <h1>Instructivo para registro del automotor</h1>
+            <p>Guías paso a paso para realizar tus trámites en el Registro Único de Automotores. Mirá el video correspondiente a cada procedimiento.</p>
+        </div>
+    </header>
+
+    <main class="contenedor" id="contenido">
+        <nav class="indice" aria-label="Índice de trámites">
+            <a href="#paso-1">1. Proceso de registración</a>
+            <a href="#paso-2">2. Validación de datos y firma con validación biométrica</a>
+        </nav>
+
+        <section class="paso" id="paso-1">
+            <div class="paso-cabecera">
+                <span class="numero" aria-hidden="true">1</span>
+                <h2>Proceso de registración</h2>
+            </div>
+
+            <p>Para registrarse deben acceder a https://runa-ciudadano.jus.gob.ar y seguir los pasos indicados.</p>
+
+            <a class="boton"
+               href="https://runa-ciudadano.jus.gob.ar"
+               target="_blank"
+               rel="noopener noreferrer">
+                Ir al portal de registración ↗
+            </a>
+
+            <div class="video">
+                <video controls preload="metadata" playsinline>
+                    <source src="Videos/1%20Proceso_de_Registro.mp4" type="video/mp4">
+                    Tu navegador no soporta videos HTML5.
+                    <a href="Videos/1%20Proceso_de_Registro.mp4">Descargar video</a>
+                </video>
+            </div>
+
+            <p class="nota">Si es su primera vez, complete el registro de usuario antes de continuar con el trámite.</p>
+        </section>
+
+        <section class="paso" id="paso-2">
+            <div class="paso-cabecera">
+                <span class="numero" aria-hidden="true">2</span>
+                <h2>Validación de datos y firma con validación biométrica</h2>
+            </div>
+
+            <p>En este video se muestra el paso a paso para realizar la validación de datos y firma con validación biométrica de un trámite ya iniciado.</p>
+
+            <a class="boton"
+               href="https://runa-ciudadano.jus.gob.ar"
+               target="_blank"
+               rel="noopener noreferrer">
+                Acceder al portal ciudadano ↗
+            </a>
+
+            <div class="video">
+                <video controls preload="metadata" playsinline>
+                    <source src="Videos/2%20parte%20del%20cliente.mp4" type="video/mp4">
+                    Tu navegador no soporta videos HTML5.
+                    <a href="Videos/2%20parte%20del%20cliente.mp4">Descargar video</a>
+                </video>
+            </div>
+
+            <p class="nota">Tenga a mano la documentación y asegúrese de contar con buena iluminación para la validación biométrica.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="contenedor">Instructivo RUNA · Registro Único de Automotores</div>
+    </footer>
+</body>
+</html>
